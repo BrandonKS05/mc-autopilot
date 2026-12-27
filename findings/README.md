@@ -10,5 +10,6 @@
 | 06 | [Getting far, and finding things on the way](06-travel-and-hunting.md) | Others | Their documentation and code |
 | 07 | [Ideas from our own mods](07-our-mods.md) | Ours | Read in our code; accuracy mostly not measured |
 | 08 | [Ideas nobody here has tested yet](08-ideas-to-test.md) | Ours unless linked | Untested |
+| 09 | [BleedingPipe: when a mod's packet can run code](09-bleedingpipe.md) | Others; the checks and scanner are ours | Their reports, plus a search of our mods and 51 repos |
 
 **The words we use:** *tested* means we ran it and compared the result. *Read in the code* means the game code says so but we didn't run it. Everything else is somebody's report, with a link.

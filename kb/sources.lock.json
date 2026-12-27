@@ -115,6 +115,10 @@
   "commit": "5040d95a391eb4fa3e08341c502ebcafd6613200",
   "license": "GPL-3.0"
  },
+ "dogboy21/serializationisbad": {
+  "commit": "15f204be7f4c0e028ca6e8a0443d399b655a49f5",
+  "license": "MIT"
+ },
  "epicfacethe3rd/BeeBox": {
   "commit": "66d5a2f4bb446fef34ed1bdaed12d6a73ab5a224",
   "license": "none stated"

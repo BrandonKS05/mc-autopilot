@@ -11,14 +11,14 @@ All 500 real kills we made dropped exactly what we predicted. We haven't tried i
 
 | Folder | What it is |
 |---|---|
-| [findings/](findings/README.md) | Eight write-ups: loot prediction, coordinate leaks, chunk trails, seed cracking, dupes, travel, our own mods, and ideas nobody has tested |
-| [experiments/](experiments/) | The loot predictor, the kills we recorded, and the tests. Needs only Python 3 |
-| [kb/](kb/) | A search engine over 51 research and mod repos plus our findings |
+| [findings/](findings/README.md) | Nine write-ups: loot prediction, coordinate leaks, chunk trails, seed cracking, dupes, travel, our own mods, ideas nobody has tested, and the BleedingPipe mod bug |
+| [experiments/](experiments/) | The loot predictor, the kills we recorded, the tests, and a scanner for unsafe mods. Needs only Python 3 |
+| [kb/](kb/) | A search engine over 52 research and mod repos plus our findings |
 | [src/](src/) | The bot |
 | [baritone/](baritone/README.md) | Our patch that makes Baritone 1.20.0 work on 26.4 |
 
 ## Search what other people found
-This downloads the 51 repos at fixed versions (about 1 GB) and indexes them:
+This downloads the 52 repos at fixed versions (about 1 GB) and indexes them:
 
 ```bash
 python3 kb/kb.py fetch
