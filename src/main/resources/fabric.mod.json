@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "autopilot",
+  "version": "0.1.0",
+  "name": "Autopilot",
+  "description": "Single-player bot that plays survival by itself. Refuses to run on servers.",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.brandon.autopilot.Autopilot"] },
+  "depends": { "fabricloader": ">=0.20.1", "minecraft": "~26.4", "java": ">=25", "fabric-api": "*", "baritone": "*" }
+}

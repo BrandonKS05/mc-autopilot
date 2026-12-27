@@ -1,0 +1,23 @@
+plugins { id 'net.fabricmc.fabric-loom' version "${loom_version}" }
+version = '0.1.0'
+group = 'dev.brandon'
+base { archivesName = 'autopilot' }
+dependencies {
+	minecraft "com.mojang:minecraft:${project.minecraft_version}"
+	implementation "net.fabricmc:fabric-loader:${project.loader_version}"
+	implementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
+	compileOnly files('libs/baritone.jar')
+}
+tasks.withType(JavaCompile).configureEach { it.options.release = 25 }
+java { sourceCompatibility = JavaVersion.VERSION_25; targetCompatibility = JavaVersion.VERSION_25 }
+loom {
+	runs {
+		client {
+			programArgs '--username', 'Autopilot'
+			vmArg '-Xmx4G'
+			if (project.hasProperty('world')) vmArg "-Dautopilot.world=${project.property('world')}"
+			if (project.hasProperty('lootTest')) vmArg "-Dautopilot.lootTest=${project.property('lootTest')}"
+			if (project.hasProperty('seed')) vmArg "-Dautopilot.seed=${project.property('seed')}"
+		}
+	}
+}

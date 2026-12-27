@@ -1,0 +1,206 @@
+{
+ "0ttr-hq/rosegold-dragon": {
+  "commit": "8bfc75af87ab28ba662f349b4e5dae9afc09fe4b",
+  "license": "MIT"
+ },
+ "0xTas/stardust": {
+  "commit": "0cdba3913efbc7fe974d4fcc8ae053132bdbb92b",
+  "license": "GPL-3.0"
+ },
+ "19MisterX98/Nether_Bedrock_Cracker": {
+  "commit": "74da51b969ece1aa126ae9f7c62faf9541f43f11",
+  "license": "LGPL"
+ },
+ "19MisterX98/SeedcrackerX": {
+  "commit": "4f4067dd85d63ab99bf529f6aa04180a468a693c",
+  "license": "MIT"
+ },
+ "CCBlueX/LiquidBounce": {
+  "commit": "d7ec989112e9fb3c3a1e76f24a2af6c7de13a89a",
+  "license": "GPL-3.0"
+ },
+ "Cubitect/cubiomes": {
+  "commit": "e61f90580cbdd883214a8054670dacae655e59c0",
+  "license": "MIT"
+ },
+ "DrexHD/SeedGuard": {
+  "commit": "a30cb2c32f473811263b472795a16746a1bb8675",
+  "license": "MIT"
+ },
+ "DupersUnited/dupersunited-mod": {
+  "commit": "0703b586bb19e56467ca83b2981bb13564e3c989",
+  "license": "GPL-3.0"
+ },
+ "Earthcomputer/EnchantmentCracker": {
+  "commit": "311d29136cd7f4bf855f560aacf4296d8ba41f4d",
+  "license": "MIT"
+ },
+ "Earthcomputer/clientcommands": {
+  "commit": "dd7167ce990ff6e039b72835eda606b39b6f3a7d",
+  "license": "LGPL"
+ },
+ "GrimAnticheat/Grim": {
+  "commit": "36085262c46aa6c858598461528d1408bd9966a4",
+  "license": "GPL-3.0"
+ },
+ "HEBEI77/SequenceGuard": {
+  "commit": "aa8cf5042cefd534aaa9dfc1f1847b43958badef",
+  "license": "GPL-3.0"
+ },
+ "HackerRouter/TradePredictor261": {
+  "commit": "309b62f33dd4748756af440516e286b323a66f65",
+  "license": "none stated"
+ },
+ "Hexay/orereversal": {
+  "commit": "c5a987b4e239a080f1e137d37f63c96a16fee5ec",
+  "license": "MIT"
+ },
+ "Ivan8or/GoldenDupes": {
+  "commit": "249fe7c103955925d3983fb480fd15d6bd45e7b4",
+  "license": "Apache-2.0"
+ },
+ "Jimgannnnnn/26.x-Minecraft-Villager-Trade-Predict-Tool": {
+  "commit": "2fda926afa5eb76da48d4faf5444b72f9d6d81fd",
+  "license": "MIT"
+ },
+ "Likon69/HunterBuddy": {
+  "commit": "6efc5321af4e153e0c9eb0f4eec74f29f95b7465",
+  "license": "GPL-3.0"
+ },
+ "MeteorDevelopment/meteor-client": {
+  "commit": "d55aa7ab3a5f44d4d2d150abc4af78d5ae8ffda7",
+  "license": "GPL-3.0"
+ },
+ "MinceraftMC/PlayerCulling": {
+  "commit": "70c50b0682786e8e90428d2e1ebfb9fb4ac9ee7a",
+  "license": "AGPL-3.0"
+ },
+ "MineDojo/Voyager": {
+  "commit": "55e45a880755d0c8c66ca7fb5fe7962ac8974f89",
+  "license": "MIT"
+ },
+ "PrismarineJS/mineflayer": {
+  "commit": "34bcfd254585f6cda0da17cb4b0f88537fdc7659",
+  "license": "MIT"
+ },
+ "RedCarlos26/HIGTools": {
+  "commit": "49025823e3057fbb682413b31dd6c79271564b27",
+  "license": "GPL-3.0"
+ },
+ "Tiegao1337/AntiSeedCracker": {
+  "commit": "aa21dd34f0266fcc9393597661aebd2b441921cc",
+  "license": "GPL-3.0"
+ },
+ "Wurst-Imperium/Wurst7": {
+  "commit": "3fc9e15dd83ac1cd32e7511dc831d9578f1ce249",
+  "license": "GPL-3.0"
+ },
+ "XJungit/seeker-craft": {
+  "commit": "b62bac8c4ae8a349ba6c298219b25eef1dbc9b8c",
+  "license": "MIT"
+ },
+ "Zetaggwp/mc-villager-rng-manipulation": {
+  "commit": "f676766954214b147baaf54547e9364dc14bbc86",
+  "license": "MIT"
+ },
+ "babbaj/nether-pathfinder": {
+  "commit": "f0568cc6f7630932b92b7cf72ef8504f33d19c06",
+  "license": "none stated"
+ },
+ "cabaletta/baritone": {
+  "commit": "1119b73b46bd0bb0e3184b01b8d8f6382e94cdd9",
+  "license": "LGPL"
+ },
+ "dekrom/BepHaxAddon": {
+  "commit": "5040d95a391eb4fa3e08341c502ebcafd6613200",
+  "license": "GPL-3.0"
+ },
+ "epicfacethe3rd/BeeBox": {
+  "commit": "66d5a2f4bb446fef34ed1bdaed12d6a73ab5a224",
+  "license": "none stated"
+ },
+ "etianl/Trouser-Streak": {
+  "commit": "b2455f6c23cdc0cb3f375584c3d150b5e775d457",
+  "license": "none stated"
+ },
+ "gaucho-matrero/altoclef": {
+  "commit": "af22e3bc2f03dde45da703f5f7535baae18ea486",
+  "license": "MIT"
+ },
+ "gnembon/fabric-carpet": {
+  "commit": "c8a292ef781e07d9e28781ad97a94b173115fa06",
+  "license": "MIT"
+ },
+ "koboshchan/grassblocks-cracker": {
+  "commit": "59239f8c11dffd3e42f34ebf1abc52150a2800d6",
+  "license": "MIT"
+ },
+ "lambda-client/lambda": {
+  "commit": "dcf2da7468211d6355ba7f3bc17e5c5c73aa7031",
+  "license": "GPL-3.0"
+ },
+ "maruohon/litematica": {
+  "commit": "27efd02b5f691a8999f1ac3854269f9fa202b5ca",
+  "license": "LGPL"
+ },
+ "miles352/meteor-stashhunting-addon": {
+  "commit": "5f4c8d08b1d0f46c8d54998713217f72bb18f8da",
+  "license": "none stated"
+ },
+ "mindcraft-bots/mindcraft": {
+  "commit": "a678dd2a9a63a701b5b6de41af6f2fc021310947",
+  "license": "MIT"
+ },
+ "mjtb49/ChunkRandomReversal": {
+  "commit": "e5298429c9d6ff09772dc9ffee2a73db1a638a03",
+  "license": "none stated"
+ },
+ "mjtb49/LattiCG": {
+  "commit": "11e007edf4485dc236f26e71bc4420ec157c5430",
+  "license": "MIT"
+ },
+ "nerdsinspace/nocom-explanation": {
+  "commit": "6dc7f65437ff3af4b851473fd5251e2d980e5b1c",
+  "license": "none stated"
+ },
+ "rebane2001/mapartcraft": {
+  "commit": "0f24df5d7a913f978bdd4738de95bc11461d497e",
+  "license": "GPL-3.0"
+ },
+ "rfresh2/NoTextureRotations": {
+  "commit": "75938257d18be90dd9592236f707de88c8223032",
+  "license": "Apache-2.0"
+ },
+ "rfresh2/XaeroPlus": {
+  "commit": "ec58000396101bd26ddc0457b6b146719ef36f7b",
+  "license": "MIT"
+ },
+ "rfresh2/ZenithProxy": {
+  "commit": "756c5d921795ee95fab23a6980eeb129b2c2e331",
+  "license": "AGPL-3.0"
+ },
+ "spawnmason/randar-explanation": {
+  "commit": "e65ac507c51b69ef0e71710c1d9d374f3258f2e4",
+  "license": "none stated"
+ },
+ "sylveya-com/AnarchyExploitFixes": {
+  "commit": "d6e3ed90b89ba7abc077848a05615c51b1e8b658",
+  "license": "GPL-3.0"
+ },
+ "wlm3201/loot-radar": {
+  "commit": "dac4bfd8d98f840d2a6c75d8881dd31c44c3d2ca",
+  "license": "MIT"
+ },
+ "xpple/NetherBedrockCracker": {
+  "commit": "f4e427b855fac5b752c4397df69c0e021d4ef778",
+  "license": "LGPL"
+ },
+ "xpple/SeedMapper": {
+  "commit": "b10a4cb9da4d96101b1cc0e2eaedde5d62818b8e",
+  "license": "LGPL"
+ },
+ "zoyluoblue/mc_aiplayer": {
+  "commit": "a029fa6a3760fd0f83834c104051b041d986da60",
+  "license": "MIT"
+ }
+}

@@ -1,0 +1,8 @@
+{
+  "explained exploits": ["spawnmason/randar-explanation", "nerdsinspace/nocom-explanation", "epicfacethe3rd/BeeBox", "rfresh2/NoTextureRotations"],
+  "seed and rng": ["Earthcomputer/clientcommands", "Earthcomputer/EnchantmentCracker", "19MisterX98/SeedcrackerX", "19MisterX98/Nether_Bedrock_Cracker", "xpple/NetherBedrockCracker", "Cubitect/cubiomes", "mjtb49/LattiCG", "mjtb49/ChunkRandomReversal", "Hexay/orereversal", "HackerRouter/TradePredictor261", "koboshchan/grassblocks-cracker", "wlm3201/loot-radar", "xpple/SeedMapper", "Jimgannnnnn/26.x-Minecraft-Villager-Trade-Predict-Tool", "Zetaggwp/mc-villager-rng-manipulation"],
+  "clients and addons": ["MeteorDevelopment/meteor-client", "Wurst-Imperium/Wurst7", "CCBlueX/LiquidBounce", "lambda-client/lambda", "etianl/Trouser-Streak", "miles352/meteor-stashhunting-addon", "RedCarlos26/HIGTools", "0xTas/stardust", "dekrom/BepHaxAddon", "Likon69/HunterBuddy", "rfresh2/XaeroPlus"],
+  "bots and automation": ["cabaletta/baritone", "babbaj/nether-pathfinder", "rfresh2/ZenithProxy", "gaucho-matrero/altoclef", "PrismarineJS/mineflayer", "mindcraft-bots/mindcraft", "MineDojo/Voyager", "zoyluoblue/mc_aiplayer", "XJungit/seeker-craft", "0ttr-hq/rosegold-dragon", "maruohon/litematica", "gnembon/fabric-carpet", "rebane2001/mapartcraft"],
+  "dupes": ["DupersUnited/dupersunited-mod", "Ivan8or/GoldenDupes"],
+  "defenses": ["sylveya-com/AnarchyExploitFixes", "GrimAnticheat/Grim", "MinceraftMC/PlayerCulling", "DrexHD/SeedGuard", "Tiegao1337/AntiSeedCracker", "HEBEI77/SequenceGuard"]
+}
